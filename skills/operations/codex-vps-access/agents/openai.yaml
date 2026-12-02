@@ -1,0 +1,4 @@
+interface:
+  display_name: "Настройка доступа Codex к VPS"
+  short_description: "Безопасный SSH-доступ Codex к Ubuntu VPS"
+  default_prompt: "Используй $codex-vps-access, чтобы безопасно настроить SSH-доступ Codex к моему Ubuntu VPS без установки Codex CLI на сервер."

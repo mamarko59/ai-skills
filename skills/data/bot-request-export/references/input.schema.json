@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bot-request-export.schema.json",
+  "title": "Bot request export input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "metadata", "requests", "clarifications"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["as_of", "timezone"],
+      "properties": {
+        "as_of": {"type": "string", "format": "date-time"},
+        "timezone": {"type": "string", "description": "IANA timezone, например Asia/Yekaterinburg"}
+      }
+    },
+    "requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "created_at", "text"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "created_at": {"type": "string", "format": "date-time"},
+          "text": {"type": "string"},
+          "status": {"type": "string"}
+        }
+      }
+    },
+    "clarifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "request_id", "created_at", "text"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "request_id": {"type": "string", "minLength": 1},
+          "created_at": {"type": "string", "format": "date-time"},
+          "text": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "name": "ai-native-project",
+    "category": "business",
+    "path": "skills/business/ai-native-project",
+    "title": "Ведение AI-native проекта",
+    "description": "Контекст, рабочие процессы, пилоты и проверка результата."
+  },
+  {
+    "name": "krasinsky-ai-native-company",
+    "category": "business",
+    "path": "skills/business/krasinsky-ai-native-company",
+    "title": "AI-native диагностика по Красинскому",
+    "description": "Разбор рабочего процесса, потерь и измеримого результата."
+  },
+  {
+    "name": "rinat-abdullin-method",
+    "category": "business",
+    "path": "skills/business/rinat-abdullin-method",
+    "title": "Практики Рината Абдуллина",
+    "description": "Личный контекст, совместная работа и передача задач агентам."
+  },
+  {
+    "name": "ai-transformation-capability-program",
+    "category": "business",
+    "path": "skills/business/ai-transformation-capability-program",
+    "title": "Программа AI-трансформации",
+    "description": "От первой диагностики до самостоятельной AI-практики команды."
+  },
+  {
+    "name": "client-discovery-context",
+    "category": "business",
+    "path": "skills/business/client-discovery-context",
+    "title": "Разбор клиентских встреч",
+    "description": "Факты, решения, обязательства и обновление контекста проекта."
+  },
+  {
+    "name": "service-estimate-calculator",
+    "category": "business",
+    "path": "skills/business/service-estimate-calculator",
+    "title": "Расчёт стоимости услуг",
+    "description": "Трудозатраты, расходы, риски и клиентская цена."
+  },
+  {
+    "name": "ai-practical-session",
+    "category": "training",
+    "path": "skills/training/ai-practical-session",
+    "title": "Практическое AI-занятие",
+    "description": "Сценарий ведущего, упражнения, тайминг и результат участника."
+  },
+  {
+    "name": "ai-report-recovery",
+    "category": "operations",
+    "path": "skills/operations/ai-report-recovery",
+    "title": "Восстановление AI-отчётов",
+    "description": "Диагностика пропусков, повторная обработка и контроль доставки."
+  },
+  {
+    "name": "codex-vps-access",
+    "category": "operations",
+    "path": "skills/operations/codex-vps-access",
+    "title": "SSH-доступ к VPS",
+    "description": "Настройка доступа с локального компьютера и проверка подключения."
+  },
+  {
+    "name": "service-document-pack",
+    "category": "documents",
+    "path": "skills/documents/service-document-pack",
+    "title": "Документы на услуги",
+    "description": "Комплект по согласованному шаблону и проверка условий."
+  },
+  {
+    "name": "bot-request-export",
+    "category": "data",
+    "path": "skills/data/bot-request-export",
+    "title": "Выгрузка обращений из бота",
+    "description": "JSON → Excel с сохранением исходного текста и проверкой связей."
+  },
+  {
+    "name": "3d-print-prep",
+    "category": "making",
+    "path": "skills/making/3d-print-prep",
+    "title": "Подготовка 3D-печати",
+    "description": "Геометрия, съёмные поддержки и проверка нарезки."
+  }
+]

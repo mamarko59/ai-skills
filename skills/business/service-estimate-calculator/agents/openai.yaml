@@ -1,0 +1,7 @@
+interface:
+  display_name: "Расчёт сметы услуг"
+  short_description: "Рассчитывает цену и границы сметы"
+  default_prompt: "Используй $service-estimate-calculator, чтобы рассчитать внутреннюю смету и клиентскую цену этой услуги."
+
+policy:
+  allow_implicit_invocation: true
